@@ -1,0 +1,121 @@
+region,cases,crime_type,year
+South Delhi,145,Theft,2023
+North Delhi,203,Robbery,2023
+West Delhi,167,Assault,2023
+East Delhi,189,Burglary,2023
+Central Delhi,234,Theft,2023
+South West Delhi,178,Robbery,2023
+North West Delhi,156,Assault,2023
+North East Delhi,198,Burglary,2023
+New Delhi,123,Vandalism,2023
+Shahdara,167,Theft,2023
+South Delhi,98,Vandalism,2023
+North Delhi,156,Theft,2023
+West Delhi,234,Robbery,2023
+East Delhi,121,Assault,2023
+Central Delhi,189,Robbery,2023
+South West Delhi,145,Assault,2023
+North West Delhi,201,Burglary,2023
+North East Delhi,134,Vandalism,2023
+New Delhi,176,Theft,2023
+Shahdara,198,Robbery,2023
+South Delhi,176,Burglary,2023
+North Delhi,87,Vandalism,2023
+West Delhi,145,Theft,2023
+East Delhi,198,Robbery,2023
+Central Delhi,156,Assault,2023
+South West Delhi,223,Burglary,2023
+North West Delhi,134,Vandalism,2023
+North East Delhi,178,Theft,2023
+New Delhi,145,Robbery,2023
+Shahdara,212,Assault,2023
+South Delhi,212,Assault,2023
+North Delhi,134,Burglary,2023
+West Delhi,109,Vandalism,2023
+East Delhi,167,Theft,2023
+Central Delhi,198,Robbery,2023
+South West Delhi,187,Assault,2023
+North West Delhi,156,Burglary,2023
+North East Delhi,145,Vandalism,2023
+New Delhi,189,Theft,2023
+Shahdara,167,Robbery,2023
+South Delhi,189,Robbery,2023
+North Delhi,223,Assault,2023
+West Delhi,156,Burglary,2023
+East Delhi,145,Vandalism,2023
+Central Delhi,212,Assault,2023
+South West Delhi,176,Burglary,2023
+North West Delhi,198,Vandalism,2023
+North East Delhi,189,Theft,2023
+New Delhi,156,Robbery,2023
+Shahdara,234,Assault,2023
+South Delhi,167,Theft,2024
+North Delhi,189,Robbery,2024
+West Delhi,201,Assault,2024
+East Delhi,156,Burglary,2024
+Central Delhi,223,Theft,2024
+South West Delhi,167,Robbery,2024
+North West Delhi,189,Assault,2024
+North East Delhi,178,Burglary,2024
+New Delhi,145,Vandalism,2024
+Shahdara,201,Theft,2024
+South Delhi,123,Vandalism,2024
+North Delhi,178,Theft,2024
+West Delhi,145,Robbery,2024
+East Delhi,190,Assault,2024
+Central Delhi,167,Burglary,2024
+South West Delhi,198,Vandalism,2024
+North West Delhi,156,Theft,2024
+North East Delhi,212,Robbery,2024
+New Delhi,178,Assault,2024
+Shahdara,189,Burglary,2024
+South Delhi,211,Burglary,2024
+North Delhi,134,Vandalism,2024
+West Delhi,189,Theft,2024
+East Delhi,167,Robbery,2024
+Central Delhi,201,Assault,2024
+South West Delhi,189,Burglary,2024
+North West Delhi,145,Vandalism,2024
+North East Delhi,167,Theft,2024
+New Delhi,198,Robbery,2024
+Shahdara,156,Assault,2024
+South Delhi,198,Theft,2025
+North Delhi,234,Robbery,2025
+West Delhi,189,Assault,2025
+East Delhi,201,Burglary,2025
+Central Delhi,256,Theft,2025
+South West Delhi,178,Robbery,2025
+North West Delhi,212,Assault,2025
+North East Delhi,189,Burglary,2025
+New Delhi,167,Vandalism,2025
+Shahdara,223,Theft,2025
+South Delhi,145,Vandalism,2025
+North Delhi,189,Theft,2025
+West Delhi,178,Robbery,2025
+East Delhi,234,Assault,2025
+Central Delhi,189,Burglary,2025
+South West Delhi,201,Vandalism,2025
+North West Delhi,167,Theft,2025
+North East Delhi,223,Robbery,2025
+New Delhi,189,Assault,2025
+Shahdara,198,Burglary,2025
+South Delhi,223,Robbery,2025
+North Delhi,167,Assault,2025
+West Delhi,201,Burglary,2025
+East Delhi,178,Vandalism,2025
+Central Delhi,234,Theft,2025
+South West Delhi,189,Robbery,2025
+North West Delhi,212,Assault,2025
+North East Delhi,198,Burglary,2025
+New Delhi,178,Vandalism,2025
+Shahdara,245,Theft,2025
+South Delhi,189,Assault,2025
+North Delhi,212,Burglary,2025
+West Delhi,167,Vandalism,2025
+East Delhi,198,Theft,2025
+Central Delhi,223,Robbery,2025
+South West Delhi,178,Assault,2025
+North West Delhi,189,Burglary,2025
+North East Delhi,201,Vandalism,2025
+New Delhi,212,Theft,2025
+Shahdara,189,Robbery,2025
